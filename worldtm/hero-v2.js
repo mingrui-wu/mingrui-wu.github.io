@@ -52,7 +52,7 @@ function heroDescriptionAt(d, s) {
   if (s.phase === 'observe') return step + 'Move to a new view.';
   if (s.transferring) return step + 'Move this view and camera pose into Writer.';
   if (s.phase === 'write') return step + 'Write this view into memory.';
-  return step + `Read memory at ${d.queries.length} fixed query poses.`;
+  return step + 'Read the current memory to predict views at the query poses.';
 }
 
 async function loadHero() {
