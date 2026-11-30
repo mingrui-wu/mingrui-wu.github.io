@@ -50,7 +50,6 @@ function heroDescriptionAt(d, s) {
   if (s.kind === 'final') return `Compare predictions at the ${d.queries.length} fixed query poses.`;
   const step = `Step ${s.displayed}: `;
   if (s.phase === 'observe') return step + 'Move to a new view.';
-  if (s.transferring) return step + 'Move this view and camera pose into Writer.';
   if (s.phase === 'write') return step + 'Write this view into memory.';
   return step + 'Read the current memory to predict views at the query poses.';
 }
@@ -344,9 +343,9 @@ function initHero(d, asset) {
       });
     }
     const phase = s.kind === 'intro' ? 'Ready' : s.kind === 'final' ? 'Complete'
-      : s.phase === 'observe' ? 'Observing' : s.transferring ? 'Sending inputs' : s.phase === 'write' ? 'Writing'
+      : s.phase === 'observe' ? 'Observing' : s.phase === 'write' ? 'Writing'
       : s.phase === 'read' ? 'Reading' : 'Reviewing';
-    const phaseKey = `${s.kind}-${s.phase}-${s.displayed}-${s.transferring}`;
+    const phaseKey = `${s.kind}-${s.phase}-${s.displayed}`;
     if (phaseKey !== lastPhase) {
       lastPhase = phaseKey; $('phase-label').textContent = phase;
       const description = heroDescriptionAt(d, s);
