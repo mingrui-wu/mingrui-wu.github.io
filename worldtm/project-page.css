@@ -122,6 +122,10 @@ sup { margin-left: 2px; font-size: .65em; line-height: 0; vertical-align: super;
 .results-table .ours-row th { font-weight: 650; }
 .results-table .ours-row .ivp-column { background: #dfedf9; }
 .table-caption { max-width: 800px; margin: 16px 0 0; color: var(--page-muted); font-size: 16px; line-height: 1.5; }
+.citation-section h2 { text-align: left; }
+.citation-section p { margin: 0 0 20px; color: #383838; font-size: 16px; line-height: 1.5; }
+.citation-section pre { margin: 0; padding: 20px; background: #f5f5f5; color: #363636; white-space: pre-wrap; overflow-wrap: anywhere; }
+.citation-section code { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; font-size: 14px; line-height: 1.7; }
 .takeaways-section { padding-top: 68px; padding-bottom: 116px; }
 .takeaways-section h2 { margin-bottom: 40px; }
 .takeaways-list { margin: 0 auto; }
